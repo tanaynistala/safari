@@ -1,0 +1,12 @@
+{
+  "actions" : {
+    "build" : {
+      "enabled" : true,
+      "script" : "bun build"
+    },
+    "run" : {
+      "enabled" : true,
+      "script" : "bun dev"
+    }
+  }
+}
